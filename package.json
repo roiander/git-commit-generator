@@ -1,0 +1,35 @@
+{
+  "name": "git-commit-message-generator",
+  "version": "1.0.0",
+  "description": "A CLI tool to generate professional git commit messages",
+  "main": "dist/cli.js",
+  "bin": {
+    "gcm": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "commander": "^9.4.1",
+    "cosmiconfig": "^8.0.0",
+    "dotenv": "^17.2.1",
+    "openai": "^5.11.0",
+    "simple-git": "^3.15.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.2.5",
+    "@types/node": "^18.11.18",
+    "jest": "^29.3.1",
+    "ts-jest": "^29.0.3",
+    "typescript": "^4.9.4"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "cli"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
